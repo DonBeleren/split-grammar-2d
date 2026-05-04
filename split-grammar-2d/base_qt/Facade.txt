@@ -1,0 +1,7 @@
+Depth = -300
+R = rect(200,200)
+-----------------------------------------
+Sp = split("y",.1,.5){F1|F2|F3}
+F1 = split("x",.1,.5){concrete|glass|concrete}
+F2 = split("x",.1,.5){brick|window|brick}
+F3 = split("x",.1,.5){glass|door|glass}

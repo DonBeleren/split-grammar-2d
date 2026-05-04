@@ -1,0 +1,41 @@
+# Visual Studio build output
+[Dd]ebug/
+[Rr]elease/
+x64/
+Win32/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio per-user / IDE state
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.aps
+*.VC.db
+*.VC.opendb
+.vs/
+
+# Compilation artifacts
+*.obj
+*.o
+*.lib
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.tlog
+*.log
+
+# Qt VS Tools intermediates
+GeneratedFiles/
+Facade2D/base_qt/base_qt/
+Facade2D/base_qt/base_qt.qtvscr
+
+# OS junk
+Thumbs.db
+.DS_Store
+ehthumbs.db
+desktop.ini
